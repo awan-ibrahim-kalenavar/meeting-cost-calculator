@@ -1,0 +1,126 @@
+/**
+ * ParticipantList Component Styles
+ */
+
+.participant-list {
+  margin-top: 1.5rem;
+}
+
+.participant-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.participant-list-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.participant-count {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  background: rgba(99, 102, 241, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+}
+
+.participant-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: var(--card-bg);
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-fast);
+  animation: slideIn 0.3s ease forwards;
+}
+
+.participant-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.participant-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.participant-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.participant-details {
+  flex: 1;
+}
+
+.participant-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.participant-cost {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.participant-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.participant-cost-breakdown {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  margin-top: 0.25rem;
+}
+
+.empty-participants {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-secondary);
+  background: rgba(99, 102, 241, 0.05);
+  border-radius: 8px;
+  border: 2px dashed rgba(99, 102, 241, 0.2);
+}
+
+.empty-participants-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+  .participant-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .participant-info {
+    width: 100%;
+  }
+  
+  .participant-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
